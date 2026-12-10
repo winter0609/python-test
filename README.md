@@ -72,11 +72,7 @@ allure serve report
 
 ## 持续集成
 
-GitHub Actions 在 push、pull request 和手动触发时运行离线客户端单元测试。需要真实 Spring Boot、MySQL 和 Redis 的集成测试不在 CI 中自动执行，以免误连外部或生产环境。
-
-## 来源与许可
-
-测试工程的起始仓库为 [wintests/pytestDemo](https://github.com/wintests/pytestDemo)；本仓库不包含其原始 FlaskDemo 代码和数据。原仓库没有随下载源码包提供许可证文件，因此不要再分发其中的原始代码。为本仓库新增代码选择许可证前，请确认你希望授予的使用权限。
+GitHub Actions 在 push、pull request 和手动触发时运行离线客户端单元测试
 
 ## 安全说明
 

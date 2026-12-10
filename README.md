@@ -1,4 +1,4 @@
-# 心灵港湾 API 自动化测试项目
+#  API 自动化测试项目
 
 Python 接口自动化测试工程，使用 Requests + pytest 对本地Spring Boot API 进行测试。
 

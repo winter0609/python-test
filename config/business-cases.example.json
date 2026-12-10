@@ -1,0 +1,18 @@
+{
+  "_instructions": "Copy to config/business-cases.local.json. Fill payloads using real test-environment IDs and documented fields. Empty payloads intentionally fail configuration validation. Never use a production account or production data.",
+  "appointment": {
+    "_payload_hint": "Supply a complete valid appointment body, including counselorId and scheduleId. Use an available dedicated test schedule; a used schedule may make a repeat run fail.",
+    "payload": {},
+    "expected_data": {}
+  },
+  "assessment": {
+    "_payload_hint": "Supply a complete valid assessment body, including scaleId and answers in the actual backend format. No answer structure is assumed by this test project.",
+    "payload": {},
+    "expected_data": {}
+  },
+  "mood": {
+    "_payload_hint": "Supply a complete valid mood diary body, including a valid moodType and moodScore, plus any other required fields.",
+    "payload": {},
+    "expected_data": {}
+  }
+}
